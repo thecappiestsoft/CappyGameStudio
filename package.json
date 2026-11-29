@@ -4,7 +4,7 @@
   "private": true,
   "description": "CappyGameStudio – edukacyjne studio gier 2D bez kodu (wersja dla szkół Infotech). Jedna strona HTML, bez serwera.",
   "author": "CappySoft.pl",
-  "license": "UNLICENSED",
+  "license": "MIT",
   "scripts": {
     "build": "node build/build.js",
     "watch": "node build/build.js --watch",
