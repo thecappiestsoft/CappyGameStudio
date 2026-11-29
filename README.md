@@ -3,7 +3,7 @@
 Edukacyjne studio gier 2D „bez kodu, bez bloczków, bez AI” dla szkół Infotech.
 Uczniowie składają gry z obiektów, komponentów (zachowań) i zasad, a potem grają w nie od razu w przeglądarce.
 
-© 2026 CappySoft.pl. Wszelkie prawa zastrzeżone.
+© 2026 CappySoft.pl · licencja [MIT](LICENSE)
 
 Aplikacja to **jedna strona HTML**. Nie potrzebuje serwera, bazy danych ani bibliotek z sieci, bo wszystkie skrypty i style są w środku pliku. Projekty uczniów zapisują się w przeglądarce (IndexedDB).
 To repozytorium dzieli tę stronę na mniejsze pliki, żeby wygodnie się nad nią pracowało. Skrypt budowania skleja je z powrotem w jeden plik.
