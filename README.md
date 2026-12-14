@@ -1,5 +1,7 @@
 # CappyGameStudio 1.7.0 – kod źródłowy
 
+🌐 **Opis, zrzuty ekranu i wskazówki dla nauczycieli:** [CappyGameStudio na CappySoft.pl](https://cappysoft.pl/2026/11/29/cappygamestudio/)
+
 Edukacyjne studio gier 2D „bez kodu, bez bloczków, bez AI” dla szkół Infotech.
 Uczniowie składają gry z obiektów, komponentów (zachowań) i zasad, a potem grają w nie od razu w przeglądarce.
 
