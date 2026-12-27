@@ -190,3 +190,7 @@ Zmień numer w czterech miejscach: `APP_VERSION`/`APP_BUILD` w `screens/30-karty
 - Dostępność: obsługa klawiaturą, widoczny fokus, `prefers-reduced-motion` (ustawienie `SET.rm`), etykiety ARIA.
 - Ochrona małoletnich: aplikacja nie zbiera danych osobowych, wszystko zostaje w przeglądarce. Teksty w aplikacji przypominają, żeby nie wpisywać w grach nazwisk, adresów ani zdjęć osób.
 - Brak zależności w czasie działania i brak zapytań do sieci.
+
+## Dostępność
+
+Stan dostępności (WCAG 2.2 AA) opisuje [DOSTEPNOSC.md](DOSTEPNOSC.md).
