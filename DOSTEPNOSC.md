@@ -14,11 +14,11 @@ Błędy WCAG w axe przed i po poprawkach: 28 → 0. Liczone łącznie na 12 ekra
 - [x] Sprawdzone okno ma nazwę, przejmuje fokus, zamyka się klawiszem Esc, oddaje fokus przyciskowi (2.4.3, 4.1.2)
 - [x] Plansza gry działała już z klawiatury. Etykiety szablonów mają teraz czytelny kontrast
 - [x] Ikony w menu na telefonie mają nazwy
+- [x] Klawiatura na dalszych ekranach: skrypt przeszedł klawiszem Tab 3 ekrany. Nigdzie się nie zaciął, a każdy element ma nazwę (2.1.1, 2.1.2, 4.1.2)
 
 ## Do zrobienia
 
 - [ ] Test z NVDA i ręczny test klawiaturą.
-- [ ] Klawiatura na dalszych ekranach: skrypt sprawdził tylko ekran startowy i jedno okno.
 
 ## Zgłaszanie problemów
 
