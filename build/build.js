@@ -29,7 +29,8 @@ function build() {
   const t0 = Date.now();
   const manifest = JSON.parse(read('build/manifest.json'));
   let html = read('src/shell.html');
-  html = inject(html, '/*CSS*/', joinParts(manifest.css));
+  html = inject(html, '/*CSS*/', joinParts(manifest.css) + '\n' + read('src/app/cappy-a11y.css'));
+  html = inject(html, '/*A11Y*/', read('src/app/cappy-a11y.js')); // warstwa dostępności
   html = inject(html, '/*ENGINE*/', joinParts(manifest.engine));
   html = inject(html, '/*APP*/', joinParts(manifest.app));
   fs.mkdirSync(DIST, { recursive: true });
